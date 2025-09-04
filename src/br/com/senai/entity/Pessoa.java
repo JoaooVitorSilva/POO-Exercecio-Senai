@@ -6,15 +6,17 @@ public class Pessoa {
     private String cpf;
     private int idade;
     private String email;
+    private Endereco endereco;
 
     public Pessoa() {
     }
 
-    public Pessoa(String nome, String cpf, int idade, String email) {
+    public Pessoa(String nome, String cpf, int idade, String email, Endereco endereco) {
         this.nome = nome;
         this.cpf = cpf;
         this.idade = idade;
         this.email = email;
+        this.endereco = endereco;
     }
 
     public Pessoa(String nome,int idade) {
@@ -52,5 +54,13 @@ public class Pessoa {
 
     public void setEmail(String email) {
         this.email = email;
+    }
+
+    public Endereco getEndereco() {
+        return endereco;
+    }
+
+    public void setEndereco(Endereco endereco) {
+        this.endereco = endereco;
     }
 }
